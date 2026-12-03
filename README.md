@@ -13,8 +13,9 @@ Full GDScript source, playable browser demos, public guides & API reference, and
 
 **All 3 Plugins Bundle:** Get Grid Placement, Calendar Time, and Item Vault together for **$40** (save $15 / 27% off $55) on itch.io → [Godot 4 Plugin Bundle](https://itch.io/s/229154/godot-4-plugin-bundle-all-3-plugins)
 
-## Free Godot 4 Guides & Courses
+## Free Godot 4 Guides, Courses & Supporters
 - **Written Tutorials & Recipes:** [christutorials.com/articles](https://christutorials.com/articles/)
 - **Plugin Guides & API Docs:** [christutorials.com/docs](https://christutorials.com/docs/)
-- **YouTube Channel:** [youtube.com/@ChrisTutorials](https://www.youtube.com/@ChrisTutorials)
+- **YouTube Channel:** [youtube.com/c/ChrisTutorialsYT](https://www.youtube.com/c/ChrisTutorialsYT)
 - **itch.io Storefront:** [chris-tutorials.itch.io](https://chris-tutorials.itch.io/)
+- **Supporters:** [Patreon](https://patreon.com/christutorials) · [Ko-fi](https://ko-fi.com/christutorials)
