@@ -1,6 +1,13 @@
 # Chris' Tutorials
 
-Practical **Godot 4** plugins, written guides, and video courses — [christutorials.com](https://christutorials.com/).
+Indie game developer, educator, and toolmaker — [christutorials.com](https://christutorials.com/) · [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) · [itch.io](https://chris-tutorials.itch.io/)
+
+## What I'm Working On
+- **Thistletide (Odin):** Building an autonomous NPC simulation & living-world game in **Odin** (emergent AI behavior, destructible buildings, real-time town simulation) — follow devlogs on [YouTube](https://www.youtube.com/c/ChrisTutorialsYT).
+- **Godot 4 Crash Courses:** Free full-project Godot 4 tutorials and crash courses on [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) + complete structured courses at [christutorials.com/courses](https://christutorials.com/courses/).
+- **Godot 4 Plugins:** Production-tested GDScript systems with playable browser demos, public docs, and free Lite editions below.
+
+---
 
 ## Godot 4 Plugins
 Full GDScript source, playable browser demos, public guides & API reference, and commercial-use licensing.
@@ -13,9 +20,10 @@ Full GDScript source, playable browser demos, public guides & API reference, and
 
 **All 3 Plugins Bundle:** Get Grid Placement, Calendar Time, and Item Vault together for **$40** (save $15 / 27% off $55) on itch.io → [Godot 4 Plugin Bundle](https://itch.io/s/229154/godot-4-plugin-bundle-all-3-plugins)
 
-## Free Godot 4 Guides, Courses & Supporters
+---
+
+## Guides, Courses & Supporters
 - **Written Tutorials & Recipes:** [christutorials.com/articles](https://christutorials.com/articles/)
 - **Plugin Guides & API Docs:** [christutorials.com/docs](https://christutorials.com/docs/)
-- **YouTube Channel:** [youtube.com/c/ChrisTutorialsYT](https://www.youtube.com/c/ChrisTutorialsYT)
-- **itch.io Storefront:** [chris-tutorials.itch.io](https://chris-tutorials.itch.io/)
+- **Structured Courses (Udemy / Skillshare / YouTube):** [christutorials.com/courses](https://christutorials.com/courses/)
 - **Supporters (paid supporter downloads via Patreon & YouTube Community Posts):** [Patreon](https://patreon.com/christutorials) · [YouTube Membership](https://www.youtube.com/c/ChrisTutorialsYT/join) ([Community Posts](https://www.youtube.com/@ChrisTutorialsYT/posts)) · [Ko-fi](https://ko-fi.com/christutorials)
