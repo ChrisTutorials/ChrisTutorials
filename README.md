@@ -18,4 +18,4 @@ Full GDScript source, playable browser demos, public guides & API reference, and
 - **Plugin Guides & API Docs:** [christutorials.com/docs](https://christutorials.com/docs/)
 - **YouTube Channel:** [youtube.com/c/ChrisTutorialsYT](https://www.youtube.com/c/ChrisTutorialsYT)
 - **itch.io Storefront:** [chris-tutorials.itch.io](https://chris-tutorials.itch.io/)
-- **Supporters:** [Patreon](https://patreon.com/christutorials) · [Ko-fi](https://ko-fi.com/christutorials)
+- **Supporters (paid supporter downloads via Patreon & YouTube Community Posts):** [Patreon](https://patreon.com/christutorials) · [YouTube Membership](https://www.youtube.com/c/ChrisTutorialsYT/join) ([Community Posts](https://www.youtube.com/@ChrisTutorialsYT/posts)) · [Ko-fi](https://ko-fi.com/christutorials)
