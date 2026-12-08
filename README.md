@@ -1,11 +1,23 @@
 # Chris' Tutorials
 
-Indie game developer, educator, and toolmaker — [christutorials.com](https://christutorials.com/) · [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) · [itch.io](https://chris-tutorials.itch.io/)
+Software & game systems developer building real-time simulations, reusable game architecture, and commercial Godot 4 plugins.  
+**Core stack:** Odin, C#, GDScript, Rust, C++, Python · [christutorials.com](https://christutorials.com/) · [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) · [itch.io](https://chris-tutorials.itch.io/)
 
 ## What I'm Working On
-- **Thistletide (Odin):** Building an autonomous NPC simulation & living-world game in **Odin** (emergent AI behavior, destructible buildings, real-time town simulation) — follow devlogs on [YouTube](https://www.youtube.com/c/ChrisTutorialsYT).
-- **Godot 4 Crash Courses:** Free full-project Godot 4 tutorials and crash courses on [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) + complete structured courses at [christutorials.com/courses](https://christutorials.com/courses/).
-- **Godot 4 Plugins:** Production-tested GDScript systems with playable browser demos, public docs, and free Lite editions below.
+- **Thistletide (Odin):** Autonomous NPC simulation & living-world game written in **Odin** — emergent AI behavior, destructible buildings, and real-time town simulation ([devlogs on YouTube](https://www.youtube.com/c/ChrisTutorialsYT)).
+- **Godot 4 Plugins:** Commercial-grade, modular GDScript systems with playable browser demos, public API docs, and open Lite editions.
+- **Godot 4 Crash Courses:** Free full-project Godot 4 tutorials on [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) and structured courses at [christutorials.com/courses](https://christutorials.com/courses/).
+
+---
+
+## Selected Public Engineering Repos
+Most active simulation and game work lives in private repositories; below is a sample of public systems and libraries across languages:
+
+- **[flow_field_pathfinder](https://github.com/ChrisTutorials/flow_field_pathfinder)** *(C++)* — Flow-field pathfinding plugin for Godot.
+- **[bevy-goals](https://github.com/ChrisTutorials/bevy-goals)** *(Rust)* — Headless-safe Bevy plugin for condition-based goals, milestones, and progress tracking.
+- **[GameUserSessions](https://github.com/ChrisTutorials/GameUserSessions)** *(C#)* — Engine-agnostic user and session identity library with Godot and Unity adapters.
+- **[PixelPerfectCameraGodot](https://github.com/ChrisTutorials/PixelPerfectCameraGodot)** *(GDScript)* — Pixel-perfect 2D follower camera with jitter diagnostics.
+- **[security_testing](https://github.com/ChrisTutorials/security_testing)** *(Go)* — Penetration testing packages for validating Go web endpoints.
 
 ---
 
