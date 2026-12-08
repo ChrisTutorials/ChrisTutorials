@@ -1,7 +1,7 @@
 # Chris' Tutorials
 
 Software & game systems developer building real-time simulations, reusable game architecture, and commercial Godot 4 plugins.  
-**Core stack:** Odin, C#, GDScript, Rust, C++, Python · [christutorials.com](https://christutorials.com/) · [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) · [itch.io](https://chris-tutorials.itch.io/)
+**Core stack:** Odin, C#, GDScript, Python · [christutorials.com](https://christutorials.com/) · [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) · [itch.io](https://chris-tutorials.itch.io/)
 
 ## What I'm Working On
 - **Thistletide (Odin):** Autonomous NPC simulation & living-world game written in **Odin** — emergent AI behavior, destructible buildings, and real-time town simulation ([devlogs on YouTube](https://www.youtube.com/c/ChrisTutorialsYT)).
@@ -11,12 +11,11 @@ Software & game systems developer building real-time simulations, reusable game 
 ---
 
 ## Selected Public Engineering Repos
-Most active simulation and game work lives in private repositories; below is a sample of public systems and libraries across languages:
+Most active simulation and game work lives in private repositories; below is a sample of public systems and libraries:
 
-- **[flow_field_pathfinder](https://github.com/ChrisTutorials/flow_field_pathfinder)** *(C++)* — Flow-field pathfinding plugin for Godot.
-- **[bevy-goals](https://github.com/ChrisTutorials/bevy-goals)** *(Rust)* — Headless-safe Bevy plugin for condition-based goals, milestones, and progress tracking.
 - **[GameUserSessions](https://github.com/ChrisTutorials/GameUserSessions)** *(C#)* — Engine-agnostic user and session identity library with Godot and Unity adapters.
 - **[PixelPerfectCameraGodot](https://github.com/ChrisTutorials/PixelPerfectCameraGodot)** *(GDScript)* — Pixel-perfect 2D follower camera with jitter diagnostics.
+- **[minimap_dev](https://github.com/ChrisTutorials/minimap_dev)** *(GDScript)* — Reusable presentation-only minimap plugin for Godot 4.x.
 - **[security_testing](https://github.com/ChrisTutorials/security_testing)** *(Go)* — Penetration testing packages for validating Go web endpoints.
 
 ---
