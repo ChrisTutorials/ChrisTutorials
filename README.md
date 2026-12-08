@@ -1,40 +1,38 @@
 # Chris' Tutorials
 
-Software & game systems developer building real-time simulations, reusable game architecture, and commercial Godot 4 plugins.  
-**Core stack:** Odin, C#, GDScript, Python · [christutorials.com](https://christutorials.com/) · [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) · [itch.io](https://chris-tutorials.itch.io/)
-
-## What I'm Working On
-- **Thistletide (Odin):** Autonomous NPC simulation & living-world game written in **Odin** — emergent AI behavior, destructible buildings, and real-time town simulation ([devlogs on YouTube](https://www.youtube.com/c/ChrisTutorialsYT)).
-- **Godot 4 Plugins:** Commercial-grade, modular GDScript systems with playable browser demos, public API docs, and open Lite editions.
-- **Godot 4 Crash Courses:** Free full-project Godot 4 tutorials on [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) and structured courses at [christutorials.com/courses](https://christutorials.com/courses/).
+Software & game systems engineer building real-time simulations, modular Godot 4 architecture, and developer tooling.  
+**Core stack:** Odin · C# · GDScript · Python  
+[christutorials.com](https://christutorials.com/) · [API Docs](https://christutorials.com/docs/) · [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) · [itch.io](https://chris-tutorials.itch.io/)
 
 ---
 
-## Selected Public Engineering Repos
-Most active simulation and game work lives in private repositories; below is a sample of public systems and libraries:
+## Featured Systems
 
-- **[GameUserSessions](https://github.com/ChrisTutorials/GameUserSessions)** *(C#)* — Engine-agnostic user and session identity library with Godot and Unity adapters.
-- **[PixelPerfectCameraGodot](https://github.com/ChrisTutorials/PixelPerfectCameraGodot)** *(GDScript)* — Pixel-perfect 2D follower camera with jitter diagnostics.
-- **[minimap_dev](https://github.com/ChrisTutorials/minimap_dev)** *(GDScript)* — Reusable presentation-only minimap plugin for Godot 4.x.
-- **[security_testing](https://github.com/ChrisTutorials/security_testing)** *(Go)* — Penetration testing packages for validating Go web endpoints.
+### Thistletide *(Odin — Private Repository)*
+Real-time 3D survival and colony simulation built from scratch in **Odin**.
+- Deterministic simulation architecture with emergent autonomous NPC behavior, needs/schedules, and destructible structures.
+- Custom native client and headless simulation verification harnesses; development progress documented on [YouTube](https://www.youtube.com/c/ChrisTutorialsYT).
+
+### Shipped Godot 4 Systems *(Public Lite Editions & Commercial Suite)*
+Production-tested, modular GDScript plugins engineered for drop-in integration, with public API documentation, playable browser demos, and open Lite repositories highlighting recent work:
+
+| System | Architecture & Scope | Public Source & Docs | Full Edition |
+|---|---|---|---|
+| **Grid Placement** | 2D & 3D grid building, ghost previews, edge-socket snapping & terrain brushes | [Lite Repo](https://github.com/ChrisTutorials/grid-placement-lite) · [Docs](https://christutorials.com/docs/grid-placement/) · [Browser Demo](https://chris-tutorials.itch.io/grid-placement-godot#game_drop) | [Overview ($25)](https://christutorials.com/plugins/grid-placement/) |
+| **Calendar Time** | Shared simulation clock, custom calendars, seasons, crop ageing & day/night cycles | [Lite Repo](https://github.com/ChrisTutorials/calendar-time-lite) · [Docs](https://christutorials.com/docs/calendar-time/) · [Browser Demo](https://chris-tutorials.itch.io/calendar-time-godot#game_drop) | [Overview ($15)](https://christutorials.com/plugins/calendar-time/) |
+| **Item Vault** | Drag-and-drop inventory grids, pickups, loot tables, crafting, shops & JSON saves | [Lite Repo](https://github.com/ChrisTutorials/item-vault-lite) · [Docs](https://christutorials.com/docs/item-vault/) · [Browser Demo](https://chris-tutorials.itch.io/item-vault-godot#game_drop) | [Overview ($15)](https://christutorials.com/plugins/item-vault/) |
+
+*Full 3-plugin suite available together via the [Godot 4 Plugin Bundle ($40)](https://itch.io/s/229154/godot-4-plugin-bundle-all-3-plugins).*
+
+### Open-Source Libraries & Components
+- **[GameUserSessions](https://github.com/ChrisTutorials/GameUserSessions)** *(C#)* — Engine-agnostic user and session identity library (`Core`, `Godot`, and `Unity` adapters) built around service-oriented abstractions.
+- **[PixelPerfectCameraGodot](https://github.com/ChrisTutorials/PixelPerfectCameraGodot)** *(GDScript)* — Pixel-perfect 2D follower camera for Godot with built-in jitter diagnostics.
+- **[minimap_dev](https://github.com/ChrisTutorials/minimap_dev)** *(GDScript)* — Presentation-only minimap shell decoupled from game state via a generic `MinimapSnapshot` / `MinimapDataSource` boundary.
 
 ---
 
-## Godot 4 Plugins
-Full GDScript source, playable browser demos, public guides & API reference, and commercial-use licensing.
-
-| Plugin | What it adds | Price | Links |
-|---|---|---:|---|
-| **Grid Placement** | 2D & 3D grid building, ghost previews, edge-socket snapping & terrain brushes | $25 | [Overview](https://christutorials.com/plugins/grid-placement/) · [Docs](https://christutorials.com/docs/grid-placement/) · [Free Lite](https://github.com/ChrisTutorials/grid-placement-lite) · [itch.io Demo](https://chris-tutorials.itch.io/grid-placement-godot#game_drop) |
-| **Calendar Time** | Shared game clock, custom calendar UI, seasons, crop ageing & day/night cycles | $15 | [Overview](https://christutorials.com/plugins/calendar-time/) · [Docs](https://christutorials.com/docs/calendar-time/) · [Free Lite](https://github.com/ChrisTutorials/calendar-time-lite) · [itch.io Demo](https://chris-tutorials.itch.io/calendar-time-godot#game_drop) |
-| **Item Vault** | Drag-and-drop inventory grids, pickups, loot tables, crafting, shops & saves | $15 | [Overview](https://christutorials.com/plugins/item-vault/) · [Docs](https://christutorials.com/docs/item-vault/) · [Free Lite](https://github.com/ChrisTutorials/item-vault-lite) · [itch.io Demo](https://chris-tutorials.itch.io/item-vault-godot#game_drop) |
-
-**All 3 Plugins Bundle:** Get Grid Placement, Calendar Time, and Item Vault together for **$40** (save $15 / 27% off $55) on itch.io → [Godot 4 Plugin Bundle](https://itch.io/s/229154/godot-4-plugin-bundle-all-3-plugins)
-
----
-
-## Guides, Courses & Supporters
-- **Written Tutorials & Recipes:** [christutorials.com/articles](https://christutorials.com/articles/)
-- **Plugin Guides & API Docs:** [christutorials.com/docs](https://christutorials.com/docs/)
-- **Structured Courses (Udemy / Skillshare / YouTube):** [christutorials.com/courses](https://christutorials.com/courses/)
-- **Supporters (paid supporter downloads via Patreon & YouTube Community Posts):** [Patreon](https://patreon.com/christutorials) · [YouTube Membership](https://www.youtube.com/c/ChrisTutorialsYT/join) ([Community Posts](https://www.youtube.com/@ChrisTutorialsYT/posts)) · [Ko-fi](https://ko-fi.com/christutorials)
+## Technical Writing & Education
+- **Documentation & API References:** [christutorials.com/docs](https://christutorials.com/docs/)
+- **Written Guides & Recipes:** [christutorials.com/articles](https://christutorials.com/articles/)
+- **Full-Project Crash Courses (YouTube / Udemy / Skillshare):** [christutorials.com/courses](https://christutorials.com/courses/)
+- **Supporter Channels:** [Patreon](https://patreon.com/christutorials) · [YouTube Membership](https://www.youtube.com/c/ChrisTutorialsYT/join) ([Community Posts](https://www.youtube.com/@ChrisTutorialsYT/posts)) · [Ko-fi](https://ko-fi.com/christutorials)
