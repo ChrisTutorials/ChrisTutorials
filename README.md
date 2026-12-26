@@ -2,7 +2,7 @@
 
 Software & game systems engineer building real-time simulations, modular Godot 4 architecture, and developer tooling.  
 **Core stack:** Odin · C# · GDScript · Python  
-[christutorials.com](https://christutorials.com/) · [Godot Plugins](https://christutorials.com/plugins/) · [API Docs](https://christutorials.com/docs/) · [YouTube](https://www.youtube.com/c/ChrisTutorialsYT) · [itch.io](https://chris-tutorials.itch.io/)
+[christutorials.com](https://christutorials.com/) · [Godot Plugins](https://christutorials.com/plugins/) · [API Docs](https://christutorials.com/docs/) · [YouTube](https://www.youtube.com/@ChrisTutorialsYT) · [itch.io](https://chris-tutorials.itch.io/)
 
 ---
 
@@ -28,7 +28,7 @@ Production-tested, modular GDScript plugins engineered for drop-in integration, 
 ### Thistletide *(Odin — Private Repository)*
 Real-time 3D survival and colony simulation built from scratch in **Odin**.
 - Deterministic simulation architecture with emergent autonomous NPC behavior, needs/schedules, and destructible structures.
-- Custom native client and headless simulation verification harnesses; development progress documented on [YouTube](https://www.youtube.com/c/ChrisTutorialsYT).
+- Custom native client and headless simulation verification harnesses; development progress documented on [YouTube](https://www.youtube.com/@ChrisTutorialsYT).
 
 ### Open-Source Libraries & Components
 - **[GameUserSessions](https://github.com/ChrisTutorials/GameUserSessions)** *(C#)* — Engine-agnostic user and session identity library (`Core`, `Godot`, and `Unity` adapters) built around service-oriented abstractions.
@@ -40,5 +40,5 @@ Real-time 3D survival and colony simulation built from scratch in **Odin**.
 ## Technical Writing & Education
 - **Documentation & API References:** [christutorials.com/docs](https://christutorials.com/docs/)
 - **Written Guides & Recipes:** [christutorials.com/articles](https://christutorials.com/articles/)
-- **Full-Project Crash Courses (YouTube / Udemy / Skillshare):** [christutorials.com/courses](https://christutorials.com/courses/)
-- **Supporter Channels:** [Patreon](https://patreon.com/christutorials) · [YouTube Membership](https://www.youtube.com/c/ChrisTutorialsYT/join) ([Community Posts](https://www.youtube.com/@ChrisTutorialsYT/posts)) · [Ko-fi](https://ko-fi.com/christutorials)
+- **Full-Project Crash Courses (YouTube):** [christutorials.com/courses](https://christutorials.com/courses/)
+- **Supporter Channels:** [Patreon](https://patreon.com/christutorials) · [YouTube Membership](https://www.youtube.com/@ChrisTutorialsYT/join) ([Community Posts](https://www.youtube.com/@ChrisTutorialsYT/posts)) · [Ko-fi](https://ko-fi.com/christutorials)
