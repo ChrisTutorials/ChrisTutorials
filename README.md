@@ -40,5 +40,5 @@ Real-time 3D survival and colony simulation built from scratch in **Odin**.
 ## Technical Writing & Education
 - **Documentation & API References:** [christutorials.com/docs](https://christutorials.com/docs/)
 - **Written Guides & Recipes:** [christutorials.com/articles](https://christutorials.com/articles/)
-- **Full-Project Crash Courses (YouTube / Udemy / Skillshare):** [christutorials.com/courses](https://christutorials.com/courses/)
+- **Full-Project Crash Courses (YouTube):** [christutorials.com/courses](https://christutorials.com/courses/)
 - **Supporter Channels:** [Patreon](https://patreon.com/christutorials) · [YouTube Membership](https://www.youtube.com/@ChrisTutorialsYT/join) ([Community Posts](https://www.youtube.com/@ChrisTutorialsYT/posts)) · [Ko-fi](https://ko-fi.com/christutorials)
